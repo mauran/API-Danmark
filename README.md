@@ -234,6 +234,7 @@ Du skal have en "relation" til firmaet der udstiller API'et, betalt eller ej.
 | [APIAPI.dk - API til at finde API'erne](https://apiapi.dk/)                                                                         |           JSON           |     Public     |
 | [Circle K/Ingo](https://www.circlek.dk/media-assets/uploads/2025-12/DK%20Fuel%20Prices%20API%20doc.pdf)                             |           JSON           |     Public     |
 | [Dansk Data API](https://danskdataapi.dk/)                                                                                          |           JSON           |    Private     |
+| [Datafordeler-broen](https://datafordeler-broen.magictouch.dk/dokumentation/) - Datafordelerens gamle REST-kald til BBR og DAR      |           JSON           |    Private     |
 | [Det Centrale Ordregister](https://ordregister.dk/)                                                                                 |           JSON           |     Public     |
 | [Det Danske Filminstitut](https://www.dfi.dk/viden-om-film/filmdatabasen/abne-data)                                                 |           XML            |     Public     |
 | [Domainbutler](https://domainbutler.dk/om) - Nyligt slettede .dk-domæner                                                           |           JSON           |     Public     |
